@@ -7,6 +7,7 @@ I'll keep this short:
 * The `/telem` endpoint sends data that may be more personal, like playtime, mod count, website/launcher performance etc.
   * This is completely optional, **disabled by default** even.
   * Regions with GDPR or GDPR-adjacent laws are blocked from sending any data via this endpoint. It will bounce back with a `451 Blocked for Legal Reasons` error if tried.
+    * To check if your country is on the blocklist, check [`gdpr.rs`](https://github.com/OneDSix/1d6-api/blob/main/api/src/utils/gdpr.rs).
 * We will never sell anything. All data is deleted after 30 days.
 
 Really. Thats it.
