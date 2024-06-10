@@ -79,4 +79,4 @@ TODO
 ## What if I dont want to use an SDK?
 
 You could always use raw HTTP requests and save cookies in a file or the program itself.\
-The REST API is explained [here]().
+The REST API is explained [here](https://github.com/OneDSix/1d6-api/wiki/REST-API).
